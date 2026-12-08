@@ -3,8 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/coldwater-10/V2ray-Config
 #profile-web-page-url: https://github.com/coldwater-10/V2ray-Config
-vless://146eb6cf-a99c-4022-85ca-022cf81502dc@195.74.93.254:443?security=reality&encryption=none&pbk=7ReQIe2kMtP4rCrptgH5glkOM-JGcSAPzHNxOED-Z0s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=web.max.ru&sid=247fd6dab1a34a48#🇬🇧GB_596_@Surfboardv2ray
-vless://1472de90-39c6-44d8-8e40-eb770b2157ff@93.115.24.179:8443?mode=auto&path=/astral-edge-h1?ed#🇱🇹LT_597_@Surfboardv2ray
 vless://14777bd9-56a5-46f6-a94f-826b4800dc05@176.108.243.192:9880?mode=gun&security=reality&encryption=none&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&fp=chrome&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aa#🇷🇺RU_598_@Surfboardv2ray
 vless://148f88dc-dcba-d224-6d5f-475f50f9294d@demsn.welnax.ir:9443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=demsn.welnax.ir#🇳🇱NL_599_@Surfboardv2ray
 vless://14b48651-3738-4926-bc09-4c04e87ff80b@5.175.249.149:443?mode=stream-one&path=/Join-JavidnamanIran-on-Telegram&security=tls&alpn=h2&encryption=none&insecure=0&host=static.lotussec.com&fp=chrome&type=xhttp&allowInsecure=0&sni=static.lotussec.com#🇩🇪DE_600_@Surfboardv2ray
@@ -603,3 +601,5 @@ vless://43add026-128a-47d3-a403-b3875b4638db@177.3.213.177:8444?security=reality
 vless://43add026-128a-47d3-a403-b3875b4638db@177.3.213.177:8446?mode=auto&path=/somonxh&security=reality&encryption=none&pbk=1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q&fp=chrome&type=xhttp&sni=yastatic.net&sid=bcefc042d39188e0#🇧🇷BR_1193_@Surfboardv2ray
 vless://43add026-128a-47d3-a403-b3875b4638db@177.3.213.177:8446?mode=auto&path=/somonxh&security=reality&encryption=none&pbk=1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q&host=177.3.213.177&fp=chrome&type=xhttp&sni=yastatic.net&sid=bcefc042d39188e0#🇧🇷BR_1194_@Surfboardv2ray
 vless://43add026-128a-47d3-a403-b3875b4638db@177.3.213.177:8446?mode=auto&path=/somonxh&security=reality&encryption=none&pbk=1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q&host=177.3.213.177&type=xhttp&sni=yastatic.net&sid=bcefc042d39188e0#🇧🇷BR_1195_@Surfboardv2ray
+vless://44285ef8-77e0-4d48-a1fc-e5cf58898f87@157.180.81.207:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&fp=chrome&sni=tcptlsdigikala.savfasf.ir.#🇫🇮FI_1196_@Surfboardv2ray
+vless://442a3ff4-fa21-45b8-b043-5f20cac365c0@5.222.38.50:4680?mode=auto&path=/&security=reality&alpn=h3,h2,http/1.1&encryption=mlkem768x25519plus.native.0rtt.4a_Jxqlbd5fyAvoUrwVy3sYbIiKe38d5MXfecwBc1EE&pbk=MLHfoPXVTlNVdyNlWs_m7WwCMwEFGsJfiKYXKp4Ex1E&host=germanyvaslll.tulnaro.ir&fp=chrome&type=xhttp&sni=germanyvaslll.tulnaro.ir&sid=6124c31616e6e29f#🇮🇷IR_1197_@Surfboardv2ray
